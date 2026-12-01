@@ -1,0 +1,5 @@
+method,seed,primary,duplicate,same_levels,same_successes,same_returns,same_lengths
+PLR⊥,2,reports/pace_v2/plr-s2-eval-qC8knQ/results.npz,reports/pace_v2/plr-s2-reeval-verified/results.npz,True,True,True,True
+PACE v2,0,reports/pace_v2/runs/F03-FULL0/attempt-1/official/results.npz,reports/pace_v2/f03-reeval-XuRP6W/seed-0/results.npz,True,True,True,True
+PACE v2,1,reports/pace_v2/runs/F03-FULL1/attempt-1/official/results.npz,reports/pace_v2/f03-reeval-XuRP6W/seed-1/results.npz,True,True,True,True
+PACE v2,2,reports/pace_v2/runs/F03-FULL2/attempt-1/official/results.npz,reports/pace_v2/f03-reeval-XuRP6W/seed-2/results.npz,True,True,True,True

@@ -1,0 +1,19 @@
+method,seed,run_name,updates,environment_steps,optimizer_updates,checkpoint_interval,solve_rate,successes,episodes,evaluation,config
+DR,0,dr-s0,30000,245760000,150000,17,0.3125,25,80,evaluations/dr/seed-0/results.npz,evaluations/dr/seed-0/config.json
+DR,1,dr-s1,30000,245760000,150000,17,0.6125,49,80,evaluations/dr/seed-1/results.npz,evaluations/dr/seed-1/config.json
+DR,2,dr-s0,30000,245760000,150000,17,0.5125,41,80,evaluations/dr/seed-2/results.npz,evaluations/dr/seed-2/config.json
+PLR⊥,0,plr-s0-resumed,30000,245760000,119350,17,0.475,38,80,evaluations/plr/seed-0/results.npz,evaluations/plr/seed-0/config.json
+PLR⊥,1,plr-s1-resumed,30000,245760000,119765,17,0.425,34,80,evaluations/plr/seed-1/results.npz,evaluations/plr/seed-1/config.json
+PLR⊥,2,plr-s0,30000,245760000,119690,17,0.45,36,80,evaluations/plr/seed-2/results.npz,evaluations/plr/seed-2/config.json
+ACCEL,0,accel-s0,30000,245760000,66405,17,0.4,32,80,evaluations/accel/seed-0/results.npz,evaluations/accel/seed-0/config.json
+ACCEL,1,accel-s1,30000,245760000,66615,17,0.525,42,80,evaluations/accel/seed-1/results.npz,evaluations/accel/seed-1/config.json
+ACCEL,2,accel-s2-20261126-024609,30000,245760000,66455,17,0.7375,59,80,evaluations/accel/seed-2/results.npz,evaluations/accel/seed-2/config.json
+PACE-ACCEL,0,pace-accel-30k-s0-20261125-160021,30000,245760000,66405,17,0.3875,31,80,evaluations/pace-accel/seed-0/results.npz,evaluations/pace-accel/seed-0/config.json
+PACE-ACCEL,1,pace-accel-30k-s1-resume85-20261126-011425,30000,245760000,66615,17,0.3875,31,80,evaluations/pace-accel/seed-1/results.npz,evaluations/pace-accel/seed-1/config.json
+PACE-ACCEL,2,pace-accel-30k-s2-20261126-012135,30000,245760000,66455,17,0.3125,25,80,evaluations/pace-accel/seed-2/results.npz,evaluations/pace-accel/seed-2/config.json
+PACE v2 · 4,0,pace-v2-f03-full0-a1,30000,245760000,66405,4,0.6375,51,80,evaluations/pace-v2-interval4/seed-0/results.npz,evaluations/pace-v2-interval4/seed-0/config.json
+PACE v2 · 4,1,pace-v2-f03-full1-a1,30000,245760000,66615,4,0.5,40,80,evaluations/pace-v2-interval4/seed-1/results.npz,evaluations/pace-v2-interval4/seed-1/config.json
+PACE v2 · 4,2,pace-v2-f03-full2-a1,30000,245760000,66455,4,0.5,40,80,evaluations/pace-v2-interval4/seed-2/results.npz,evaluations/pace-v2-interval4/seed-2/config.json
+PACE v2 · 17,0,pace-v2-f03-ckpt17-s0-20261130-144009,30000,245760000,66405,17,0.3,24,80,evaluations/pace-v2-interval17/seed-0/results.npz,evaluations/pace-v2-interval17/seed-0/config.json
+PACE v2 · 17,1,pace-v2-f03-ckpt17-s1-20261130-144009,30000,245760000,66615,17,0.5,40,80,evaluations/pace-v2-interval17/seed-1/results.npz,evaluations/pace-v2-interval17/seed-1/config.json
+PACE v2 · 17,2,pace-v2-f03-ckpt17-s2-20261130-144009,30000,245760000,66455,17,0.35,28,80,evaluations/pace-v2-interval17/seed-2/results.npz,evaluations/pace-v2-interval17/seed-2/config.json

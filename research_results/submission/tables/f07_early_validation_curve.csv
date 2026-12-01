@@ -1,0 +1,2 @@
+id,seed,update,validation,hard_validation,easy,medium,hard,long,train_solve_rate,npz
+F07,0,1000,0.490234375,0.15625,0.9765625,0.671875,0.28125,0.03125,0.7808305025100708,checkpoints/pace-v2-f07-a1/0/validation-1000.npz

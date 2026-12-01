@@ -1,0 +1,26 @@
+path,shape,levels,successes,episodes,solve_rate,source
+reports/pace_v2/f03-reeval-XuRP6W/seed-0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,51,80,0.6375,secondary
+reports/pace_v2/f03-reeval-XuRP6W/seed-1/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,40,80,0.5,secondary
+reports/pace_v2/f03-reeval-XuRP6W/seed-2/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,40,80,0.5,secondary
+reports/pace_v2/plr-s2-eval-qC8knQ/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,36,80,0.45,primary
+reports/pace_v2/plr-s2-reeval-verified/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,36,80,0.45,secondary
+reports/pace_v2/runs/F03-FULL0/attempt-1/official/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,51,80,0.6375,primary
+reports/pace_v2/runs/F03-FULL1/attempt-1/official/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,40,80,0.5,primary
+reports/pace_v2/runs/F03-FULL2/attempt-1/official/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,40,80,0.5,primary
+results/accel-s0-standard-eval/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,32,80,0.4,primary
+results/accel-s1-standard-eval/1/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,42,80,0.525,primary
+results/accel-s2-20261126-024609-standard-eval/2/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,59,80,0.7375,primary
+results/accel-smoke/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,0,80,0.0,secondary
+results/dr-s0-standard-eval/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,25,80,0.3125,primary
+results/dr-s1-standard-eval/1/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,49,80,0.6125,primary
+results/dr-s2/2/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,41,80,0.5125,primary
+results/dr-smoke-v4/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,0,80,0.0,secondary
+results/pace/gpu-smoke-v1/results/pace-accel/0/results.npz,"(2, 1)",PaceSmokeMaze,2,2,1.0,secondary
+results/pace/gpu-smoke-v1/results/pace-plr/0/results.npz,"(2, 1)",PaceSmokeMaze,2,2,1.0,secondary
+results/pace-accel-30k-s0-20261125-160021-standard-eval/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,31,80,0.3875,primary
+results/pace-accel-30k-s1-resume85-20261126-011425-standard-eval/1/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,31,80,0.3875,primary
+results/pace-accel-30k-s2-20261126-012135-standard-eval/2/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,25,80,0.3125,primary
+results/pace-lite-cpu-smoke/0/results.npz,"(1, 1)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,0,1,0.0,secondary
+results/plr-s0-resumed-standard-eval/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,38,80,0.475,primary
+results/plr-s1-resumed-standard-eval/1/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,34,80,0.425,primary
+results/plr-smoke/0/results.npz,"(10, 8)",SixteenRooms|SixteenRooms2|Labyrinth|LabyrinthFlipped|Labyrinth2|StandardMaze|StandardMaze2|StandardMaze3,0,80,0.0,secondary

@@ -1,0 +1,3 @@
+variant,comparisons,median_repeat_spearman,spearman_independent_solve_rate,spearman_progress_reachable,median_warm_batch_seconds,top25_reachable,peak_mib,source
+chunk_1,8,0.10849200331883724,0.18870294331202922,-0.16081783579013,0.3032868369998596,25,1342,results/pace/profile-comparison.json
+chunk_8,8,0.10523253318837261,0.19475382859380366,-0.1505423774037565,0.07722332700018342,25,1520,results/pace/profile-comparison.json

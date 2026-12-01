@@ -1,0 +1,4 @@
+# Preserve archival bytes so SHA-256 manifests survive clone on any platform.
+/research_results/submission/** -text
+/reports/pace_v2/source/** -text
+/checkpoints/** -text

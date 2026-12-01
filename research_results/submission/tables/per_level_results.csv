@@ -1,0 +1,121 @@
+method,seed,level,successes,attempts,solve_rate
+DR,0,SixteenRooms,10,10,1.0
+DR,0,SixteenRooms2,9,10,0.9
+DR,0,Labyrinth,0,10,0.0
+DR,0,LabyrinthFlipped,0,10,0.0
+DR,0,Labyrinth2,0,10,0.0
+DR,0,StandardMaze,0,10,0.0
+DR,0,StandardMaze2,0,10,0.0
+DR,0,StandardMaze3,6,10,0.6
+DR,1,SixteenRooms,10,10,1.0
+DR,1,SixteenRooms2,10,10,1.0
+DR,1,Labyrinth,9,10,0.9
+DR,1,LabyrinthFlipped,0,10,0.0
+DR,1,Labyrinth2,10,10,1.0
+DR,1,StandardMaze,0,10,0.0
+DR,1,StandardMaze2,10,10,1.0
+DR,1,StandardMaze3,0,10,0.0
+DR,2,SixteenRooms,10,10,1.0
+DR,2,SixteenRooms2,8,10,0.8
+DR,2,Labyrinth,10,10,1.0
+DR,2,LabyrinthFlipped,0,10,0.0
+DR,2,Labyrinth2,10,10,1.0
+DR,2,StandardMaze,0,10,0.0
+DR,2,StandardMaze2,0,10,0.0
+DR,2,StandardMaze3,3,10,0.3
+PLR⊥,0,SixteenRooms,10,10,1.0
+PLR⊥,0,SixteenRooms2,4,10,0.4
+PLR⊥,0,Labyrinth,10,10,1.0
+PLR⊥,0,LabyrinthFlipped,2,10,0.2
+PLR⊥,0,Labyrinth2,4,10,0.4
+PLR⊥,0,StandardMaze,0,10,0.0
+PLR⊥,0,StandardMaze2,8,10,0.8
+PLR⊥,0,StandardMaze3,0,10,0.0
+PLR⊥,1,SixteenRooms,8,10,0.8
+PLR⊥,1,SixteenRooms2,7,10,0.7
+PLR⊥,1,Labyrinth,3,10,0.3
+PLR⊥,1,LabyrinthFlipped,9,10,0.9
+PLR⊥,1,Labyrinth2,4,10,0.4
+PLR⊥,1,StandardMaze,0,10,0.0
+PLR⊥,1,StandardMaze2,3,10,0.3
+PLR⊥,1,StandardMaze3,0,10,0.0
+PLR⊥,2,SixteenRooms,10,10,1.0
+PLR⊥,2,SixteenRooms2,5,10,0.5
+PLR⊥,2,Labyrinth,7,10,0.7
+PLR⊥,2,LabyrinthFlipped,3,10,0.3
+PLR⊥,2,Labyrinth2,0,10,0.0
+PLR⊥,2,StandardMaze,0,10,0.0
+PLR⊥,2,StandardMaze2,10,10,1.0
+PLR⊥,2,StandardMaze3,1,10,0.1
+ACCEL,0,SixteenRooms,10,10,1.0
+ACCEL,0,SixteenRooms2,8,10,0.8
+ACCEL,0,Labyrinth,2,10,0.2
+ACCEL,0,LabyrinthFlipped,0,10,0.0
+ACCEL,0,Labyrinth2,9,10,0.9
+ACCEL,0,StandardMaze,0,10,0.0
+ACCEL,0,StandardMaze2,3,10,0.3
+ACCEL,0,StandardMaze3,0,10,0.0
+ACCEL,1,SixteenRooms,9,10,0.9
+ACCEL,1,SixteenRooms2,4,10,0.4
+ACCEL,1,Labyrinth,10,10,1.0
+ACCEL,1,LabyrinthFlipped,7,10,0.7
+ACCEL,1,Labyrinth2,0,10,0.0
+ACCEL,1,StandardMaze,1,10,0.1
+ACCEL,1,StandardMaze2,9,10,0.9
+ACCEL,1,StandardMaze3,2,10,0.2
+ACCEL,2,SixteenRooms,10,10,1.0
+ACCEL,2,SixteenRooms2,6,10,0.6
+ACCEL,2,Labyrinth,10,10,1.0
+ACCEL,2,LabyrinthFlipped,10,10,1.0
+ACCEL,2,Labyrinth2,7,10,0.7
+ACCEL,2,StandardMaze,7,10,0.7
+ACCEL,2,StandardMaze2,0,10,0.0
+ACCEL,2,StandardMaze3,9,10,0.9
+PACE-ACCEL,0,SixteenRooms,6,10,0.6
+PACE-ACCEL,0,SixteenRooms2,0,10,0.0
+PACE-ACCEL,0,Labyrinth,9,10,0.9
+PACE-ACCEL,0,LabyrinthFlipped,3,10,0.3
+PACE-ACCEL,0,Labyrinth2,8,10,0.8
+PACE-ACCEL,0,StandardMaze,0,10,0.0
+PACE-ACCEL,0,StandardMaze2,0,10,0.0
+PACE-ACCEL,0,StandardMaze3,5,10,0.5
+PACE-ACCEL,1,SixteenRooms,4,10,0.4
+PACE-ACCEL,1,SixteenRooms2,9,10,0.9
+PACE-ACCEL,1,Labyrinth,9,10,0.9
+PACE-ACCEL,1,LabyrinthFlipped,0,10,0.0
+PACE-ACCEL,1,Labyrinth2,6,10,0.6
+PACE-ACCEL,1,StandardMaze,0,10,0.0
+PACE-ACCEL,1,StandardMaze2,0,10,0.0
+PACE-ACCEL,1,StandardMaze3,3,10,0.3
+PACE-ACCEL,2,SixteenRooms,10,10,1.0
+PACE-ACCEL,2,SixteenRooms2,0,10,0.0
+PACE-ACCEL,2,Labyrinth,0,10,0.0
+PACE-ACCEL,2,LabyrinthFlipped,0,10,0.0
+PACE-ACCEL,2,Labyrinth2,0,10,0.0
+PACE-ACCEL,2,StandardMaze,5,10,0.5
+PACE-ACCEL,2,StandardMaze2,0,10,0.0
+PACE-ACCEL,2,StandardMaze3,10,10,1.0
+PACE v2,0,SixteenRooms,10,10,1.0
+PACE v2,0,SixteenRooms2,0,10,0.0
+PACE v2,0,Labyrinth,0,10,0.0
+PACE v2,0,LabyrinthFlipped,10,10,1.0
+PACE v2,0,Labyrinth2,10,10,1.0
+PACE v2,0,StandardMaze,1,10,0.1
+PACE v2,0,StandardMaze2,10,10,1.0
+PACE v2,0,StandardMaze3,10,10,1.0
+PACE v2,1,SixteenRooms,10,10,1.0
+PACE v2,1,SixteenRooms2,0,10,0.0
+PACE v2,1,Labyrinth,0,10,0.0
+PACE v2,1,LabyrinthFlipped,10,10,1.0
+PACE v2,1,Labyrinth2,0,10,0.0
+PACE v2,1,StandardMaze,10,10,1.0
+PACE v2,1,StandardMaze2,0,10,0.0
+PACE v2,1,StandardMaze3,10,10,1.0
+PACE v2,2,SixteenRooms,10,10,1.0
+PACE v2,2,SixteenRooms2,9,10,0.9
+PACE v2,2,Labyrinth,10,10,1.0
+PACE v2,2,LabyrinthFlipped,1,10,0.1
+PACE v2,2,Labyrinth2,0,10,0.0
+PACE v2,2,StandardMaze,0,10,0.0
+PACE v2,2,StandardMaze2,0,10,0.0
+PACE v2,2,StandardMaze3,10,10,1.0

@@ -1,0 +1,1405 @@
+path,array,shape,dtype,object_array
+checkpoints/pace-lite-cpu-resume/0/buffer-12.npz,scores,"(14,)",float32,False
+checkpoints/pace-lite-cpu-resume/0/buffer-12.npz,distances,"(14,)",int64,False
+checkpoints/pace-lite-cpu-resume/0/buffer-12.npz,sampled_indices,"(14,)",int64,False
+checkpoints/pace-lite-cpu-resume/0/buffer-12.npz,grad_squared,"(14,)",float32,False
+checkpoints/pace-lite-cpu-resume/0/buffer-12.npz,max_return,"(14,)",float32,False
+checkpoints/pace-lite-cpu-resume/0/buffer-12.npz,maxmc,"(14,)",float32,False
+checkpoints/pace-lite-cpu-resume/0/validation-12.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-cpu-resume/0/validation-12.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-cpu-smoke/0/buffer-12.npz,scores,"(14,)",float32,False
+checkpoints/pace-lite-cpu-smoke/0/buffer-12.npz,distances,"(14,)",int64,False
+checkpoints/pace-lite-cpu-smoke/0/buffer-12.npz,sampled_indices,"(14,)",int64,False
+checkpoints/pace-lite-cpu-smoke/0/buffer-12.npz,grad_squared,"(14,)",float32,False
+checkpoints/pace-lite-cpu-smoke/0/buffer-12.npz,max_return,"(14,)",float32,False
+checkpoints/pace-lite-cpu-smoke/0/buffer-12.npz,maxmc,"(14,)",float32,False
+checkpoints/pace-lite-cpu-smoke/0/validation-12.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-cpu-smoke/0/validation-12.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/buffer-1.npz,scores,"(32,)",float32,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/buffer-1.npz,distances,"(32,)",int64,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/buffer-1.npz,sampled_indices,"(32,)",int64,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/buffer-1.npz,grad_squared,"(32,)",float32,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/buffer-1.npz,max_return,"(32,)",float32,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/buffer-1.npz,maxmc,"(32,)",float32,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/validation-1.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-diagnose-cuda-a2/0/validation-1.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-diagnose-maxmc-a1/0/buffer-1.npz,scores,"(32,)",float32,False
+checkpoints/pace-lite-diagnose-maxmc-a1/0/buffer-1.npz,distances,"(32,)",int64,False
+checkpoints/pace-lite-diagnose-maxmc-a1/0/buffer-1.npz,sampled_indices,"(32,)",int64,False
+checkpoints/pace-lite-diagnose-maxmc-a1/0/buffer-1.npz,max_return,"(32,)",float32,False
+checkpoints/pace-lite-diagnose-maxmc-a1/0/validation-1.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-diagnose-maxmc-a1/0/validation-1.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-dispatch-smoke/0/buffer-100.npz,scores,"(2684,)",float32,False
+checkpoints/pace-lite-dispatch-smoke/0/buffer-100.npz,distances,"(256,)",int64,False
+checkpoints/pace-lite-dispatch-smoke/0/buffer-100.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-lite-dispatch-smoke/0/buffer-100.npz,grad_squared,"(2684,)",float32,False
+checkpoints/pace-lite-dispatch-smoke/0/buffer-100.npz,max_return,"(2684,)",float32,False
+checkpoints/pace-lite-dispatch-smoke/0/buffer-100.npz,maxmc,"(2684,)",float32,False
+checkpoints/pace-lite-dispatch-smoke/0/validation-100.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-dispatch-smoke/0/validation-100.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-1000.npz,maxmc,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-2000.npz,maxmc,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-3000.npz,maxmc,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-4000.npz,maxmc,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/buffer-5000.npz,maxmc,"(4000,)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-h01-fixed-20261126-211905/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-parity-alpha0/0/buffer-6.npz,scores,"(8,)",float32,False
+checkpoints/pace-lite-parity-alpha0/0/buffer-6.npz,distances,"(8,)",int64,False
+checkpoints/pace-lite-parity-alpha0/0/buffer-6.npz,sampled_indices,"(8,)",int64,False
+checkpoints/pace-lite-parity-alpha0/0/buffer-6.npz,max_return,"(8,)",float32,False
+checkpoints/pace-lite-parity-alpha0/0/validation-6.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-parity-alpha0/0/validation-6.npz,tiers,"(128,)",int32,False
+checkpoints/pace-lite-parity-MaxMC/0/buffer-6.npz,scores,"(8,)",float32,False
+checkpoints/pace-lite-parity-MaxMC/0/buffer-6.npz,distances,"(8,)",int64,False
+checkpoints/pace-lite-parity-MaxMC/0/buffer-6.npz,sampled_indices,"(8,)",int64,False
+checkpoints/pace-lite-parity-MaxMC/0/buffer-6.npz,max_return,"(8,)",float32,False
+checkpoints/pace-lite-parity-MaxMC/0/validation-6.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-lite-parity-MaxMC/0/validation-6.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-b00-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-b00-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-b00-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-b00-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-b00-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-b00-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-b00-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-b00-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-b00-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-b00-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-b00-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-b00-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-cpu-smoke-a1/0/buffer-100.npz,scores,"(64,)",float32,False
+checkpoints/pace-v2-cpu-smoke-a1/0/buffer-100.npz,distances,"(64,)",int64,False
+checkpoints/pace-v2-cpu-smoke-a1/0/buffer-100.npz,sampled_indices,"(64,)",int64,False
+checkpoints/pace-v2-cpu-smoke-a1/0/buffer-100.npz,grad_squared,"(64,)",float32,False
+checkpoints/pace-v2-cpu-smoke-a1/0/buffer-100.npz,max_return,"(64,)",float32,False
+checkpoints/pace-v2-cpu-smoke-a1/0/validation-100.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-cpu-smoke-a1/0/validation-100.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/buffer-100.npz,scores,"(64,)",float32,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/buffer-100.npz,distances,"(64,)",int64,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/buffer-100.npz,sampled_indices,"(64,)",int64,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/buffer-100.npz,grad_squared,"(64,)",float32,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/buffer-100.npz,max_return,"(64,)",float32,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/validation-100.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-cpu-smoke-resume-a1/0/validation-100.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f01-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f01-a1/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f01-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f01-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f01-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f01-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f01-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f01-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f01-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f01-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f01-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f01-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f02-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f02-a1/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f02-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f02-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f02-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f02-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f02-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f02-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f02-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f02-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f02-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f02-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-a1/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-10000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-10000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-10000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-10000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-10000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-11000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-11000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-11000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-11000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-11000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-12000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-12000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-12000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-12000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-12000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-13000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-13000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-13000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-13000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-13000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-14000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-14000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-14000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-14000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-14000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-15000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-15000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-15000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-15000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-15000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-16000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-16000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-16000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-16000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-16000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-17000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-17000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-17000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-17000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-17000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-18000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-18000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-18000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-18000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-18000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-19000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-19000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-19000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-19000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-19000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-20000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-20000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-20000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-20000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-20000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-21000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-21000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-21000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-21000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-21000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-22000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-22000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-22000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-22000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-22000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-23000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-23000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-23000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-23000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-23000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-24000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-24000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-24000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-24000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-24000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-25000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-25000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-25000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-25000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-25000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-26000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-26000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-26000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-26000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-26000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-27000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-27000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-27000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-27000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-27000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-28000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-28000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-28000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-28000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-28000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-29000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-29000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-29000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-29000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-29000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-30000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-30000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-30000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-30000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-30000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-6000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-6000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-6000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-6000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-6000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-7000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-7000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-7000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-7000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-7000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-8000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-8000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-8000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-8000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-8000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-9000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-9000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-9000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-9000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/buffer-9000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-10000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-10000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-11000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-11000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-12000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-12000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-13000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-13000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-14000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-14000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-15000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-15000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-16000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-16000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-17000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-17000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-18000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-18000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-19000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-19000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-20000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-20000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-21000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-21000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-22000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-22000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-23000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-23000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-24000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-24000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-25000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-25000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-26000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-26000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-27000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-27000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-28000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-28000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-29000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-29000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-30000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-30000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-6000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-6000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-7000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-7000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-8000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-8000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-9000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full0-a1/0/validation-9000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-10000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-10000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-10000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-10000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-10000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-11000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-11000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-11000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-11000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-11000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-12000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-12000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-12000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-12000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-12000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-13000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-13000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-13000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-13000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-13000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-14000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-14000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-14000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-14000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-14000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-15000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-15000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-15000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-15000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-15000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-16000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-16000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-16000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-16000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-16000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-17000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-17000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-17000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-17000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-17000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-18000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-18000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-18000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-18000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-18000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-19000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-19000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-19000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-19000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-19000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-20000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-20000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-20000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-20000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-20000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-21000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-21000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-21000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-21000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-21000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-22000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-22000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-22000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-22000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-22000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-23000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-23000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-23000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-23000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-23000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-24000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-24000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-24000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-24000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-24000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-25000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-25000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-25000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-25000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-25000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-26000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-26000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-26000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-26000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-26000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-27000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-27000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-27000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-27000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-27000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-28000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-28000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-28000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-28000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-28000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-29000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-29000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-29000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-29000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-29000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-30000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-30000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-30000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-30000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-30000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-6000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-6000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-6000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-6000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-6000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-7000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-7000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-7000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-7000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-7000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-8000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-8000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-8000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-8000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-8000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-9000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-9000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-9000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-9000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/buffer-9000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-10000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-10000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-11000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-11000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-12000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-12000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-13000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-13000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-14000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-14000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-15000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-15000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-16000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-16000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-17000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-17000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-18000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-18000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-19000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-19000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-20000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-20000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-21000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-21000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-22000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-22000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-23000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-23000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-24000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-24000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-25000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-25000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-26000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-26000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-27000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-27000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-28000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-28000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-29000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-29000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-30000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-30000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-6000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-6000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-7000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-7000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-8000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-8000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-9000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full1-a1/1/validation-9000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-10000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-10000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-10000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-10000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-10000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-11000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-11000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-11000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-11000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-11000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-12000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-12000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-12000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-12000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-12000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-13000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-13000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-13000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-13000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-13000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-14000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-14000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-14000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-14000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-14000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-15000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-15000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-15000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-15000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-15000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-16000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-16000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-16000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-16000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-16000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-17000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-17000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-17000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-17000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-17000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-18000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-18000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-18000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-18000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-18000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-19000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-19000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-19000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-19000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-19000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-20000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-20000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-20000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-20000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-20000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-21000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-21000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-21000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-21000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-21000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-22000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-22000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-22000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-22000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-22000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-23000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-23000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-23000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-23000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-23000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-24000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-24000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-24000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-24000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-24000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-25000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-25000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-25000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-25000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-25000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-26000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-26000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-26000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-26000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-26000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-27000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-27000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-27000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-27000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-27000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-28000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-28000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-28000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-28000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-28000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-29000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-29000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-29000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-29000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-29000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-30000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-30000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-30000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-30000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-30000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-6000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-6000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-6000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-6000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-6000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-7000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-7000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-7000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-7000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-7000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-8000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-8000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-8000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-8000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-8000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-9000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-9000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-9000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-9000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/buffer-9000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-10000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-10000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-11000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-11000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-12000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-12000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-13000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-13000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-14000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-14000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-15000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-15000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-16000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-16000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-17000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-17000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-18000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-18000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-19000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-19000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-20000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-20000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-21000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-21000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-22000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-22000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-23000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-23000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-24000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-24000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-25000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-25000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-26000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-26000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-27000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-27000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-28000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-28000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-29000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-29000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-30000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-30000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-6000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-6000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-7000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-7000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-8000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-8000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-9000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f03-full2-a1/2/validation-9000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f04-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f04-a1/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f04-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f04-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f04-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f04-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f04-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f04-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f04-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f04-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f04-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f04-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f05-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f05-a1/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f05-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f05-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f05-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f05-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f05-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f05-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f05-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f05-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f05-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f05-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f06-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-2000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-2000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-2000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-2000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-2000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-3000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-3000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-3000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-3000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-3000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-4000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-4000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-4000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-4000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-4000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-5000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-5000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-5000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f06-a1/0/buffer-5000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/buffer-5000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f06-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f06-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f06-a1/0/validation-2000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f06-a1/0/validation-2000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f06-a1/0/validation-3000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f06-a1/0/validation-3000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f06-a1/0/validation-4000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f06-a1/0/validation-4000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f06-a1/0/validation-5000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f06-a1/0/validation-5000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-f07-a1/0/buffer-1000.npz,scores,"(4000,)",float32,False
+checkpoints/pace-v2-f07-a1/0/buffer-1000.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-f07-a1/0/buffer-1000.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-f07-a1/0/buffer-1000.npz,grad_squared,"(4000,)",float32,False
+checkpoints/pace-v2-f07-a1/0/buffer-1000.npz,max_return,"(4000,)",float32,False
+checkpoints/pace-v2-f07-a1/0/validation-1000.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-f07-a1/0/validation-1000.npz,tiers,"(128,)",int32,False
+checkpoints/pace-v2-s00-a1/0/buffer-100.npz,scores,"(2684,)",float32,False
+checkpoints/pace-v2-s00-a1/0/buffer-100.npz,distances,"(256,)",int64,False
+checkpoints/pace-v2-s00-a1/0/buffer-100.npz,sampled_indices,"(256,)",int64,False
+checkpoints/pace-v2-s00-a1/0/buffer-100.npz,grad_squared,"(2684,)",float32,False
+checkpoints/pace-v2-s00-a1/0/buffer-100.npz,max_return,"(2684,)",float32,False
+checkpoints/pace-v2-s00-a1/0/validation-100.npz,returns,"(4, 128)",float32,False
+checkpoints/pace-v2-s00-a1/0/validation-100.npz,tiers,"(128,)",int32,False
+results/accel-s0-standard-eval/0/results.npz,states,(),object,True
+results/accel-s0-standard-eval/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/accel-s0-standard-eval/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/accel-s0-standard-eval/0/results.npz,levels,"(8,)",<U16,False
+results/accel-s1-standard-eval/1/results.npz,states,(),object,True
+results/accel-s1-standard-eval/1/results.npz,cum_rewards,"(10, 8)",float32,False
+results/accel-s1-standard-eval/1/results.npz,episode_lengths,"(10, 8)",int32,False
+results/accel-s1-standard-eval/1/results.npz,levels,"(8,)",<U16,False
+results/accel-s2-20261126-024609-standard-eval/2/results.npz,states,(),object,True
+results/accel-s2-20261126-024609-standard-eval/2/results.npz,cum_rewards,"(10, 8)",float32,False
+results/accel-s2-20261126-024609-standard-eval/2/results.npz,episode_lengths,"(10, 8)",int32,False
+results/accel-s2-20261126-024609-standard-eval/2/results.npz,levels,"(8,)",<U16,False
+results/accel-smoke/0/results.npz,states,(),object,True
+results/accel-smoke/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/accel-smoke/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/accel-smoke/0/results.npz,levels,"(8,)",<U16,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,parent_id,"(384,)",int64,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,parent_shortest_path,"(384,)",float32,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,valid,"(4, 384)",bool,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,same_parent,"(4, 384)",bool,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,changed_cells,"(4, 384)",int64,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,wall_delta,"(4, 384)",int64,False
+results/adaptive-mutation-diagnostics/operators-20261121-v1/metrics.npz,shortest_path,"(4, 384)",float32,False
+results/dr-s0-standard-eval/0/results.npz,states,(),object,True
+results/dr-s0-standard-eval/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/dr-s0-standard-eval/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/dr-s0-standard-eval/0/results.npz,levels,"(8,)",<U16,False
+results/dr-s1-standard-eval/1/results.npz,states,(),object,True
+results/dr-s1-standard-eval/1/results.npz,cum_rewards,"(10, 8)",float32,False
+results/dr-s1-standard-eval/1/results.npz,episode_lengths,"(10, 8)",int32,False
+results/dr-s1-standard-eval/1/results.npz,levels,"(8,)",<U16,False
+results/dr-s2/2/results.npz,states,(),object,True
+results/dr-s2/2/results.npz,cum_rewards,"(10, 8)",float32,False
+results/dr-s2/2/results.npz,episode_lengths,"(10, 8)",int32,False
+results/dr-s2/2/results.npz,levels,"(8,)",<U16,False
+results/dr-smoke-v4/0/results.npz,states,(),object,True
+results/dr-smoke-v4/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/dr-smoke-v4/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/dr-smoke-v4/0/results.npz,levels,"(8,)",<U16,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-2-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-3-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-4-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-5-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/hard_switch-6-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-2-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-3-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-4-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-5-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/recent_control-6-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-2-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-3-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-4-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-5-scores.npz,combined_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,weights,"(64,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,active,"(64,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,recent,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,maxmc,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,observed,"(32,)",bool,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,blended,"(32,)",float32,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,recent_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,maxmc_rank,"(32,)",int64,False
+results/hybrid-pilot/hybrid-smoke-20261121-v1/smooth-6-scores.npz,combined_rank,"(32,)",int64,False
+results/pace/gpu-smoke-v1/results/pace-accel/0/results.npz,states,(),object,True
+results/pace/gpu-smoke-v1/results/pace-accel/0/results.npz,cum_rewards,"(2, 1)",float32,False
+results/pace/gpu-smoke-v1/results/pace-accel/0/results.npz,episode_lengths,"(2, 1)",int32,False
+results/pace/gpu-smoke-v1/results/pace-accel/0/results.npz,levels,"(1,)",<U13,False
+results/pace/gpu-smoke-v1/results/pace-plr/0/results.npz,states,(),object,True
+results/pace/gpu-smoke-v1/results/pace-plr/0/results.npz,cum_rewards,"(2, 1)",float32,False
+results/pace/gpu-smoke-v1/results/pace-plr/0/results.npz,episode_lengths,"(2, 1)",int32,False
+results/pace/gpu-smoke-v1/results/pace-plr/0/results.npz,levels,"(1,)",<U13,False
+results/pace/score-diagnostics-s0-chunk8.npz,maxmc,"(256,)",float32,False
+results/pace/score-diagnostics-s0-chunk8.npz,pvl,"(256,)",float32,False
+results/pace/score-diagnostics-s0-chunk8.npz,score_solved,"(256,)",bool,False
+results/pace/score-diagnostics-s0-chunk8.npz,eval_solved,"(8, 256)",bool,False
+results/pace/score-diagnostics-s0-chunk8.npz,min_steps,"(256,)",float32,False
+results/pace/score-diagnostics-s0-chunk8.npz,wall_map,"(256, 13, 13)",bool,False
+results/pace/score-diagnostics-s0-chunk8.npz,agent_pos,"(256, 2)",uint32,False
+results/pace/score-diagnostics-s0-chunk8.npz,agent_dir,"(256,)",uint8,False
+results/pace/score-diagnostics-s0-chunk8.npz,goal_pos,"(256, 2)",uint32,False
+results/pace/score-diagnostics-s0-chunk8.npz,summary,(),<U2082,False
+results/pace/score-diagnostics-s0-chunk8.npz,later_solved,"(8, 256)",bool,False
+results/pace/score-diagnostics-s0-chunk8.npz,pace,"(256,)",float32,False
+results/pace/score-diagnostics-s0-chunk8.npz,pace_repeats,"(8, 256)",float32,False
+results/pace/score-diagnostics-s0.npz,maxmc,"(256,)",float32,False
+results/pace/score-diagnostics-s0.npz,pvl,"(256,)",float32,False
+results/pace/score-diagnostics-s0.npz,score_solved,"(256,)",bool,False
+results/pace/score-diagnostics-s0.npz,eval_solved,"(8, 256)",bool,False
+results/pace/score-diagnostics-s0.npz,min_steps,"(256,)",float32,False
+results/pace/score-diagnostics-s0.npz,wall_map,"(256, 13, 13)",bool,False
+results/pace/score-diagnostics-s0.npz,agent_pos,"(256, 2)",uint32,False
+results/pace/score-diagnostics-s0.npz,agent_dir,"(256,)",uint8,False
+results/pace/score-diagnostics-s0.npz,goal_pos,"(256, 2)",uint32,False
+results/pace/score-diagnostics-s0.npz,summary,(),<U2074,False
+results/pace/score-diagnostics-s0.npz,later_solved,"(8, 256)",bool,False
+results/pace/score-diagnostics-s0.npz,pace,"(256,)",float32,False
+results/pace/score-diagnostics-s0.npz,pace_repeats,"(8, 256)",float32,False
+results/pace-accel-30k-s0-20261125-160021-standard-eval/0/results.npz,states,(),object,True
+results/pace-accel-30k-s0-20261125-160021-standard-eval/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/pace-accel-30k-s0-20261125-160021-standard-eval/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/pace-accel-30k-s0-20261125-160021-standard-eval/0/results.npz,levels,"(8,)",<U16,False
+results/pace-accel-30k-s1-resume85-20261126-011425-standard-eval/1/results.npz,states,(),object,True
+results/pace-accel-30k-s1-resume85-20261126-011425-standard-eval/1/results.npz,cum_rewards,"(10, 8)",float32,False
+results/pace-accel-30k-s1-resume85-20261126-011425-standard-eval/1/results.npz,episode_lengths,"(10, 8)",int32,False
+results/pace-accel-30k-s1-resume85-20261126-011425-standard-eval/1/results.npz,levels,"(8,)",<U16,False
+results/pace-accel-30k-s2-20261126-012135-standard-eval/2/results.npz,states,(),object,True
+results/pace-accel-30k-s2-20261126-012135-standard-eval/2/results.npz,cum_rewards,"(10, 8)",float32,False
+results/pace-accel-30k-s2-20261126-012135-standard-eval/2/results.npz,episode_lengths,"(10, 8)",int32,False
+results/pace-accel-30k-s2-20261126-012135-standard-eval/2/results.npz,levels,"(8,)",<U16,False
+results/pace-lite-cpu-smoke/0/results.npz,states,(),object,True
+results/pace-lite-cpu-smoke/0/results.npz,cum_rewards,"(1, 1)",float32,False
+results/pace-lite-cpu-smoke/0/results.npz,episode_lengths,"(1, 1)",int32,False
+results/pace-lite-cpu-smoke/0/results.npz,levels,"(8,)",<U16,False
+results/plr-s0-resumed-standard-eval/0/results.npz,states,(),object,True
+results/plr-s0-resumed-standard-eval/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/plr-s0-resumed-standard-eval/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/plr-s0-resumed-standard-eval/0/results.npz,levels,"(8,)",<U16,False
+results/plr-s1-resumed-standard-eval/1/results.npz,states,(),object,True
+results/plr-s1-resumed-standard-eval/1/results.npz,cum_rewards,"(10, 8)",float32,False
+results/plr-s1-resumed-standard-eval/1/results.npz,episode_lengths,"(10, 8)",int32,False
+results/plr-s1-resumed-standard-eval/1/results.npz,levels,"(8,)",<U16,False
+results/plr-smoke/0/results.npz,states,(),object,True
+results/plr-smoke/0/results.npz,cum_rewards,"(10, 8)",float32,False
+results/plr-smoke/0/results.npz,episode_lengths,"(10, 8)",int32,False
+results/plr-smoke/0/results.npz,levels,"(8,)",<U16,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-a-1.npz,returns,"(16, 48)",float32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-a-1.npz,episode_lengths,"(16, 48)",int32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-a-2.npz,returns,"(16, 48)",float32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-a-2.npz,episode_lengths,"(16, 48)",int32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-b-1.npz,returns,"(16, 48)",float32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-b-1.npz,episode_lengths,"(16, 48)",int32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-b-2.npz,returns,"(16, 48)",float32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/fixed-b-2.npz,episode_lengths,"(16, 48)",int32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/shadow-1.npz,returns,"(16, 48)",float32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/shadow-1.npz,episode_lengths,"(16, 48)",int32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/shadow-2.npz,returns,"(16, 48)",float32,False
+results/qd-shadow-parity/parity-gpu-standard-20261121-v1/shadow-2.npz,episode_lengths,"(16, 48)",int32,False
+results/quality-diversity-diagnostics/calibration-20261121-v1/descriptors.npz,descriptors,"(4096, 2)",float32,False
+results/quality-diversity-diagnostics/calibration-20261121-v1/descriptors.npz,quality_grid,"(5, 5)",float32,False
+results/quality-diversity-diagnostics/calibration-20261121-v1/descriptors.npz,occupied,"(5, 5)",bool,False
+results/quality-diversity-diagnostics/calibration-20261121-v1/descriptors.npz,selected_niches,"(128,)",int32,False
+results/quality-diversity-diagnostics/calibration-20261121-v2/descriptors.npz,descriptors,"(4096, 2)",float32,False
+results/quality-diversity-diagnostics/calibration-20261121-v2/descriptors.npz,quality_grid,"(5, 5)",float32,False
+results/quality-diversity-diagnostics/calibration-20261121-v2/descriptors.npz,occupied,"(5, 5)",bool,False
+results/quality-diversity-diagnostics/calibration-20261121-v2/descriptors.npz,selected_niches,"(128,)",int32,False
+results/quality-diversity-diagnostics/calibration-20261121-v3/descriptors.npz,descriptors,"(4096, 2)",float32,False
+results/quality-diversity-diagnostics/calibration-20261121-v3/descriptors.npz,quality_grid,"(5, 5)",float32,False
+results/quality-diversity-diagnostics/calibration-20261121-v3/descriptors.npz,occupied,"(5, 5)",bool,False
+results/quality-diversity-diagnostics/calibration-20261121-v3/descriptors.npz,selected_niches,"(128,)",int32,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,maxmc,"(256,)",float32,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,pvl,"(256,)",float32,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,score_solved,"(256,)",bool,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,eval_solved,"(8, 256)",bool,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,min_steps,"(256,)",float32,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,wall_map,"(256, 13, 13)",bool,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,agent_pos,"(256, 2)",uint32,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,agent_dir,"(256,)",uint8,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,goal_pos,"(256, 2)",uint32,False
+results/score-diagnostics/plr-branch-smoke-seed0-checkpoint2.npz,summary,(),<U706,False
+results/score-pilot/am-learnability-s0/recent_learnability-bandit.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/am-learnability-s0/recent_learnability-bandit.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/am-learnability-s0/recent_learnability-fixed.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/am-learnability-s0/recent_learnability-fixed.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/am-learnability-s0/recent_learnability-uniform.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/am-learnability-s0/recent_learnability-uniform.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/am-learnability-s0/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/am-learnability-s0/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/am-learnability-s0/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/am-learnability-s0/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/am-learnability-s0/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/am-learnability-s0/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/har-pilot-20261120-s0-v1/A.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s0-v1/A.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s0-v1/B.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s0-v1/B.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s0-v1/C.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s0-v1/C.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s0-v1/D.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s0-v1/D.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s0-v1/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/har-pilot-20261120-s0-v1/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/har-pilot-20261120-s0-v1/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/har-pilot-20261120-s0-v1/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/har-pilot-20261120-s0-v1/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/har-pilot-20261120-s0-v1/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/har-pilot-20261120-s1-v1/A.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s1-v1/A.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s1-v1/B.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s1-v1/B.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s1-v1/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/har-pilot-20261120-s1-v1/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/har-pilot-20261120-s1-v1/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/har-pilot-20261120-s1-v1/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/har-pilot-20261120-s1-v1/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/har-pilot-20261120-s1-v1/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/har-pilot-20261120-s2-v1/A.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s2-v1/A.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s2-v1/B.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/har-pilot-20261120-s2-v1/B.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/har-pilot-20261120-s2-v1/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/har-pilot-20261120-s2-v1/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/har-pilot-20261120-s2-v1/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/har-pilot-20261120-s2-v1/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/har-pilot-20261120-s2-v1/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/har-pilot-20261120-s2-v1/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/plr-1000-s0-20261121-024350/MaxMC.npz,returns,"(4, 16, 48)",float32,False
+results/score-pilot/plr-1000-s0-20261121-024350/MaxMC.npz,episode_lengths,"(4, 16, 48)",int32,False
+results/score-pilot/plr-1000-s0-20261121-024350/pvl.npz,returns,"(4, 16, 48)",float32,False
+results/score-pilot/plr-1000-s0-20261121-024350/pvl.npz,episode_lengths,"(4, 16, 48)",int32,False
+results/score-pilot/plr-1000-s0-20261121-024350/recent_learnability.npz,returns,"(4, 16, 48)",float32,False
+results/score-pilot/plr-1000-s0-20261121-024350/recent_learnability.npz,episode_lengths,"(4, 16, 48)",int32,False
+results/score-pilot/plr-1000-s0-20261121-024350/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/plr-1000-s0-20261121-024350/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/plr-1000-s0-20261121-024350/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/plr-1000-s0-20261121-024350/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/plr-1000-s0-20261121-024350/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/plr-1000-s0-20261121-024350/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/qd-learnability-s0/fixed.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/qd-learnability-s0/fixed.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,last_evaluated,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,num_updates,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,observations,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,occupied,"(5, 5)",bool,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,quality,"(5, 5)",float32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,level_agent_dir,"(17,)",uint8,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,level_agent_pos,"(17, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,level_goal_pos,"(17, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,level_height,"(17,)",int32,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,level_wall_map,"(17, 13, 13)",bool,False
+results/score-pilot/qd-learnability-s0/map_elites-archive.npz,level_width,"(17,)",int32,False
+results/score-pilot/qd-learnability-s0/map_elites.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/qd-learnability-s0/map_elites.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,last_evaluated,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,num_updates,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,observations,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,occupied,"(5, 5)",bool,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,quality,"(5, 5)",float32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,level_agent_dir,"(17,)",uint8,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,level_agent_pos,"(17, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,level_goal_pos,"(17, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,level_height,"(17,)",int32,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,level_wall_map,"(17, 13, 13)",bool,False
+results/score-pilot/qd-learnability-s0/random_archive-archive.npz,level_width,"(17,)",int32,False
+results/score-pilot/qd-learnability-s0/random_archive.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/qd-learnability-s0/random_archive.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,last_evaluated,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,num_updates,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,observations,"(5, 5)",int32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,occupied,"(5, 5)",bool,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,quality,"(5, 5)",float32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,level_agent_dir,"(17,)",uint8,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,level_agent_pos,"(17, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,level_goal_pos,"(17, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,level_height,"(17,)",int32,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,level_wall_map,"(17, 13, 13)",bool,False
+results/score-pilot/qd-learnability-s0/shadow-archive.npz,level_width,"(17,)",int32,False
+results/score-pilot/qd-learnability-s0/shadow.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/qd-learnability-s0/shadow.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/qd-learnability-s0/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/qd-learnability-s0/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/qd-learnability-s0/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/qd-learnability-s0/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/qd-learnability-s0/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/score-pilot-20261120-s0-v1/MaxMC.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s0-v1/MaxMC.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s0-v1/pvl.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s0-v1/pvl.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s0-v1/recent_learnability.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s0-v1/recent_learnability.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s0-v1/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/score-pilot-20261120-s0-v1/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/score-pilot-20261120-s0-v1/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/score-pilot-20261120-s0-v1/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/score-pilot-20261120-s0-v1/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/score-pilot-20261120-s0-v1/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/score-pilot-20261120-s1-v1/MaxMC.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s1-v1/MaxMC.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s1-v1/pvl.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s1-v1/pvl.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s1-v1/recent_learnability.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s1-v1/recent_learnability.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s1-v1/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/score-pilot-20261120-s1-v1/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/score-pilot-20261120-s1-v1/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/score-pilot-20261120-s1-v1/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/score-pilot-20261120-s1-v1/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/score-pilot-20261120-s1-v1/validation.npz,shortest_paths,"(48,)",int64,False
+results/score-pilot/score-pilot-20261120-s2-v1/MaxMC.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s2-v1/MaxMC.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s2-v1/pvl.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s2-v1/pvl.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s2-v1/recent_learnability.npz,returns,"(2, 16, 48)",float32,False
+results/score-pilot/score-pilot-20261120-s2-v1/recent_learnability.npz,episode_lengths,"(2, 16, 48)",int32,False
+results/score-pilot/score-pilot-20261120-s2-v1/validation.npz,wall_map,"(48, 13, 13)",bool,False
+results/score-pilot/score-pilot-20261120-s2-v1/validation.npz,agent_pos,"(48, 2)",uint32,False
+results/score-pilot/score-pilot-20261120-s2-v1/validation.npz,agent_dir,"(48,)",uint8,False
+results/score-pilot/score-pilot-20261120-s2-v1/validation.npz,goal_pos,"(48, 2)",uint32,False
+results/score-pilot/score-pilot-20261120-s2-v1/validation.npz,wall_draws,"(48,)",int64,False
+results/score-pilot/score-pilot-20261120-s2-v1/validation.npz,shortest_paths,"(48,)",int64,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-0/results.npz,states,(),object,True
+reports/pace_v2/f03-reeval-XuRP6W/seed-0/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-0/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-0/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-1/results.npz,states,(),object,True
+reports/pace_v2/f03-reeval-XuRP6W/seed-1/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-1/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-1/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-2/results.npz,states,(),object,True
+reports/pace_v2/f03-reeval-XuRP6W/seed-2/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-2/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/f03-reeval-XuRP6W/seed-2/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/plr-s2-eval-qC8knQ/results.npz,states,(),object,True
+reports/pace_v2/plr-s2-eval-qC8knQ/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/plr-s2-eval-qC8knQ/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/plr-s2-eval-qC8knQ/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/plr-s2-reeval-verified/results.npz,states,(),object,True
+reports/pace_v2/plr-s2-reeval-verified/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/plr-s2-reeval-verified/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/plr-s2-reeval-verified/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/runs/F03-FULL0/attempt-1/official/results.npz,states,(),object,True
+reports/pace_v2/runs/F03-FULL0/attempt-1/official/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/runs/F03-FULL0/attempt-1/official/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/runs/F03-FULL0/attempt-1/official/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/runs/F03-FULL1/attempt-1/official/results.npz,states,(),object,True
+reports/pace_v2/runs/F03-FULL1/attempt-1/official/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/runs/F03-FULL1/attempt-1/official/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/runs/F03-FULL1/attempt-1/official/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/runs/F03-FULL2/attempt-1/official/results.npz,states,(),object,True
+reports/pace_v2/runs/F03-FULL2/attempt-1/official/results.npz,cum_rewards,"(10, 8)",float32,False
+reports/pace_v2/runs/F03-FULL2/attempt-1/official/results.npz,episode_lengths,"(10, 8)",int32,False
+reports/pace_v2/runs/F03-FULL2/attempt-1/official/results.npz,levels,"(8,)",<U16,False
+reports/pace_v2/validation.npz,wall_map,"(128, 13, 13)",bool,False
+reports/pace_v2/validation.npz,goal_pos,"(128, 2)",uint32,False
+reports/pace_v2/validation.npz,agent_pos,"(128, 2)",uint32,False
+reports/pace_v2/validation.npz,agent_dir,"(128,)",uint8,False
+reports/pace_v2/validation.npz,width,"(128,)",int32,False
+reports/pace_v2/validation.npz,height,"(128,)",int32,False
+reports/pace_v2/validation.npz,distance,"(128,)",int32,False
+reports/pace_v2/validation.npz,tier,"(128,)",int32,False

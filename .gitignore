@@ -162,7 +162,7 @@ cython_debug/
 wandb
 results
 
-# Keep all experiment checkpoints local except the six final submissions.
+# Keep all experiment checkpoints local except the nine final submissions.
 checkpoints/
 !/checkpoints/
 /checkpoints/*
@@ -172,6 +172,9 @@ checkpoints/
 !/checkpoints/pace-v2-f03-full0-a1/
 !/checkpoints/pace-v2-f03-full1-a1/
 !/checkpoints/pace-v2-f03-full2-a1/
+!/checkpoints/pace-v2-f03-ckpt17-s0-20261130-144009/
+!/checkpoints/pace-v2-f03-ckpt17-s1-20261130-144009/
+!/checkpoints/pace-v2-f03-ckpt17-s2-20261130-144009/
 /checkpoints/*/*
 !/checkpoints/accel-s0/0/
 !/checkpoints/accel-s1/1/
@@ -179,6 +182,9 @@ checkpoints/
 !/checkpoints/pace-v2-f03-full0-a1/0/
 !/checkpoints/pace-v2-f03-full1-a1/1/
 !/checkpoints/pace-v2-f03-full2-a1/2/
+!/checkpoints/pace-v2-f03-ckpt17-s0-20261130-144009/0/
+!/checkpoints/pace-v2-f03-ckpt17-s1-20261130-144009/1/
+!/checkpoints/pace-v2-f03-ckpt17-s2-20261130-144009/2/
 /checkpoints/*/*/*
 !/checkpoints/*/*/config.json
 !/checkpoints/*/*/models/
@@ -203,3 +209,6 @@ Desktop.ini
 *.swo
 .ruff_cache/
 /examples/maze_dr.py.bak
+
+# Rebuilt report output
+/research_results/submission/report-rebuilt.pdf
