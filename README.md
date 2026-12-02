@@ -1,6 +1,6 @@
 # PACE v2 — автоматический curriculum для RL-агента в лабиринтах
 
-[Отчёт PDF](Отчёт.pdf) · [Анимации прохождений](policy-videos/) · [Результаты показанных попыток](policy-videos/manifest.json)
+[Отчёт PDF](Отчёт.pdf) · [Презентация PDF](Презентация.pdf) · [Анимации прохождений](policy-videos/) · [Результаты показанных попыток](policy-videos/manifest.json)
 
 Исследовательское решение тестового задания Т-Банка на базе JaxUED. Teacher выбирает и мутирует обучающие лабиринты, используя норму градиента политики. Student — PPO с LSTM. Цель экспериментов — улучшить zero-shot solve rate относительно DR, PLR⊥ и ACCEL при одинаковом бюджете взаимодействий со средой.
 
@@ -245,7 +245,7 @@ python research_results/submission/verify_results.py
 typst compile research_results/submission/main.typ research_results/submission/report-rebuilt.pdf
 ```
 
-`.gitignore` допускает конфиги и полные `models/119/default` трёх новых политик PACE v2 с интервалом 17, трёх ранних политик с интервалом 4 и трёх ACCEL. Промежуточные checkpoint остаются локальными. Зафиксированный снимок `reports/pace_v2/source/` также включён в комплект. Эти файлы необходимо добавить в ближайший коммит вместе с отчётом и анимациями.
+`.gitignore` допускает конфиги и полные `models/119/default` трёх новых политик PACE v2 с интервалом 17, трёх ранних политик с интервалом 4 и трёх ACCEL. Промежуточные checkpoint остаются локальными. Зафиксированный снимок `reports/pace_v2/source/` также включён в комплект.
 
 В `research_results/results_summary.csv` хранится историческая сводка baseline и исходного PACE-ACCEL.
 
